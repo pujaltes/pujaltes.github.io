@@ -6,7 +6,7 @@ _site/
 
 # Ruby
 .bundle/
-vendor/
+/vendor/
 
 # OS
 .DS_Store
