@@ -20,5 +20,15 @@
   </main>
 
   {% include footer.html %}
+  <!-- GoatCounter page view analytics -->
+  <script data-goatcounter="https://pujaltes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+    // Count clicks on outbound links and PDFs
+    document.addEventListener("click", e => {
+      const a = e.target.closest("a[href]");
+      if (a && (a.host !== location.host || a.pathname.endsWith(".pdf")))
+        window.goatcounter?.count?.({ path: a.href, event: true });
+    });
+  </script>
 </body>
 </html>
